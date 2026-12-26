@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="blue">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Andrew B. Sheriff — Electronics and Telecommunications student exploring information technology, networking, data analytics, AI, and technology innovation.">
+  <meta name="description" content="Andrew B. Sheriff — Electronics and Telecommunications student interested in electronics, computer networking, optical fiber communications, and wireless and mobile communication systems.">
   <title>Andrew B. Sheriff | Technology Portfolio</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/script.js" defer></script>
@@ -11,31 +11,190 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Andrew Sheriff home"><span class="brand-mark">AS</span><span>ANDREW<span class="accent">.</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact" class="nav-contact">Contact</a>
     </nav>
+    <div class="header-controls">
+      <div class="theme-switcher" role="group" aria-label="Choose colour theme">
+        <button class="theme-option" type="button" data-theme-choice="blue" aria-label="Blue theme" aria-pressed="true" title="Blue theme"><span class="theme-swatch theme-swatch-blue" aria-hidden="true"></span><span class="theme-label">Blue</span></button>
+        <button class="theme-option" type="button" data-theme-choice="dark" aria-label="Dark theme" aria-pressed="false" title="Dark theme"><span class="theme-swatch theme-swatch-dark" aria-hidden="true"></span><span class="theme-label">Dark</span></button>
+        <button class="theme-option" type="button" data-theme-choice="light" aria-label="Light theme" aria-pressed="false" title="Light theme"><span class="theme-swatch theme-swatch-light" aria-hidden="true"></span><span class="theme-label">Light</span></button>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
   </header>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <main>
     <section class="hero section" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> STUDENT · TECHNOLOGY ENTHUSIAST</p>
         <h1>Exploring technology.<br><span class="gradient-text">Building for tomorrow.</span></h1>
-        <p class="hero-description">I'm Andrew B. Sheriff, a BSc Electronics and Telecommunications student at Njala University. I'm developing my knowledge across IT, computer networking, data analytics, artificial intelligence, and digital technologies.</p>
+        <p class="hero-description">I'm Andrew B. Sheriff, a BSc Electronics and Telecommunications student at Njala University. I'm developing my foundation in electronics, computer networking, optical fiber communications, and wireless and mobile communication systems.</p>
         <div class="hero-actions"><a class="button primary" href="#projects">Explore my projects <span>↗</span></a><a class="button secondary" href="#about">More about me</a></div>
         <div class="hero-meta"><span>BASED IN SIERRA LEONE</span><span class="meta-line"></span><span>LEARNING · PRACTISING · GROWING</span></div>
       </div>
-      <div class="hero-art portrait-art">
-        <div class="portrait-glow"></div>
-        <div class="portrait-frame"><img src="assets/images/andrew-sheriff.webp" alt="Portrait of Andrew B. Sheriff wearing a blue shirt and tie"></div>
-        <div class="portrait-caption"><span class="portrait-dot"></span><span>TECHNOLOGY · LEARNING · INNOVATION</span></div>
-        <span class="portrait-chip chip-one">IT</span><span class="portrait-chip chip-two">DATA</span><span class="portrait-chip chip-three">NET</span>
+      <div class="hero-art portrait-art" aria-label="Andrew B. Sheriff's professional portrait">
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+        <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <img src="assets/images/andrew-sheriff.webp" alt="Andrew B. Sheriff in a light blue shirt and dark tie" fetchpriority="high">
+          <span class="portrait-frame-mark">AS <i></i> E&amp;T</span>
+        </div>
+        <div class="portrait-caption"><span class="portrait-dot"></span><span>ELECTRONICS · TELECOMMUNICATIONS</span></div>
+        <span class="portrait-chip chip-one">OPTICAL</span>
+        <span class="portrait-chip chip-two">SIGNAL</span>
+        <span class="portrait-chip chip-three">NETWORK</span>
+      </div>
+    </section>
+
+    <section class="network-section" aria-labelledby="network-title">
+      <div class="network-panel">
+        <div class="network-panel-heading">
+          <div class="network-heading-copy">
+            <p class="eyebrow"><span class="status-dot"></span> NETWORK COMMUNICATION</p>
+            <h2 id="network-title">Connected systems. <span class="gradient-text">Moving signals.</span></h2>
+            <p>A visual look at how devices exchange information through wired, optical, and wireless connections.</p>
+          </div>
+          <div class="network-status" aria-label="Illustrative network animation">
+            <span class="network-status-light"></span>
+            <span><strong>SIGNAL FLOW</strong><small>VISUAL MODEL</small></span>
+          </div>
+        </div>
+
+        <div class="network-stage">
+          <div class="network-stage-grid" aria-hidden="true"></div>
+          <svg class="network-svg" viewBox="0 0 1000 420" role="img" aria-labelledby="network-svg-title network-svg-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="network-svg-title">Animated network communication diagram</title>
+            <desc id="network-svg-desc">A laptop, wireless router, connected globe, mobile device, and cloud server exchange animated data packets along glowing network paths.</desc>
+            <defs>
+              <radialGradient id="globeFill" cx="35%" cy="28%" r="75%">
+                <stop offset="0" stop-color="#1a5687" stop-opacity=".95"/>
+                <stop offset=".7" stop-color="#0b2440" stop-opacity=".98"/>
+                <stop offset="1" stop-color="#08182c"/>
+              </radialGradient>
+              <linearGradient id="pathGlow" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#4da8ff" stop-opacity=".14"/>
+                <stop offset=".5" stop-color="#5ce1e6" stop-opacity=".82"/>
+                <stop offset="1" stop-color="#4da8ff" stop-opacity=".2"/>
+              </linearGradient>
+              <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
+                <feGaussianBlur stdDeviation="5" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <!-- Network paths: the animated packets travel along these links. -->
+            <g class="network-links" fill="none" stroke-linecap="round">
+              <path class="network-link" d="M158 205 C207 167 256 123 294 108"/>
+              <path class="network-link" d="M350 108 C399 108 429 151 457 178"/>
+              <path class="network-link" d="M566 174 C643 130 732 137 815 180"/>
+              <path class="network-link" d="M548 256 C580 298 622 321 665 322"/>
+              <path class="network-link" d="M548 156 C615 89 700 65 783 77"/>
+              <path class="network-link network-link-soft" d="M845 112 C878 125 895 145 900 164"/>
+            </g>
+
+            <!-- A subtle mesh behind the central globe. -->
+            <circle cx="510" cy="211" r="91" class="globe-halo"/>
+            <circle cx="510" cy="211" r="70" class="globe-sphere" fill="url(#globeFill)"/>
+            <g class="globe-mesh" fill="none">
+              <ellipse cx="510" cy="211" rx="28" ry="70"/>
+              <ellipse cx="510" cy="211" rx="53" ry="70"/>
+              <path d="M442 190 C475 202 545 202 578 190"/>
+              <path d="M440 211 H580"/>
+              <path d="M442 232 C475 220 545 220 578 232"/>
+              <path d="M452 174 C480 184 540 184 568 174"/>
+              <path d="M452 248 C480 238 540 238 568 248"/>
+            </g>
+            <g class="globe-nodes" filter="url(#nodeGlow)">
+              <circle cx="484" cy="171" r="3.5"/><circle cx="537" cy="188" r="3"/>
+              <circle cx="472" cy="219" r="3"/><circle cx="526" cy="244" r="3.5"/>
+              <circle cx="553" cy="218" r="2.8"/>
+            </g>
+            <text class="globe-label" x="510" y="311" text-anchor="middle">GLOBAL CONNECTIVITY</text>
+
+            <!-- Laptop endpoint. -->
+            <g class="network-node laptop-node" tabindex="0" role="group" aria-label="Laptop endpoint">
+              <circle class="node-halo" cx="130" cy="207" r="51"/>
+              <circle class="node-disc" cx="130" cy="207" r="39"/>
+              <g class="node-icon" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="110" y="190" width="40" height="27" rx="3"/>
+                <path d="M104 222 H156 L151 228 H109 Z"/>
+                <path d="M121 222 H139"/>
+              </g>
+              <text class="node-label" x="130" y="278" text-anchor="middle">LAPTOP</text>
+              <text class="node-sub-label" x="130" y="294" text-anchor="middle">END DEVICE</text>
+            </g>
+
+            <!-- Router endpoint. -->
+            <g class="network-node router-node" tabindex="0" role="group" aria-label="Wireless router">
+              <circle class="node-halo" cx="322" cy="107" r="43"/>
+              <circle class="node-disc" cx="322" cy="107" r="32"/>
+              <g class="node-icon" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M307 91 L303 79 M337 91 L341 79"/>
+                <rect x="302" y="94" width="40" height="22" rx="5"/>
+                <path d="M310 105 H312 M320 105 H322 M330 105 H332"/>
+              </g>
+              <text class="node-label" x="322" y="155" text-anchor="middle">ROUTER</text>
+            </g>
+
+            <!-- Wireless tower endpoint. -->
+            <g class="network-node tower-node" tabindex="0" role="group" aria-label="Wireless communications tower">
+              <circle class="node-halo" cx="815" cy="77" r="40"/>
+              <circle class="node-disc" cx="815" cy="77" r="30"/>
+              <g class="node-icon" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M815 61 L803 91 H827 Z M815 61 V92 M808 79 H822"/>
+                <path d="M800 66 Q790 77 800 88 M830 66 Q840 77 830 88"/>
+              </g>
+              <text class="node-label" x="815" y="124" text-anchor="middle">WIRELESS</text>
+              <text class="node-sub-label" x="815" y="139" text-anchor="middle">RADIO LINK</text>
+            </g>
+
+            <!-- Cloud / server endpoint. -->
+            <g class="network-node server-node" tabindex="0" role="group" aria-label="Cloud server">
+              <circle class="node-halo" cx="868" cy="190" r="52"/>
+              <circle class="node-disc" cx="868" cy="190" r="39"/>
+              <g class="node-icon" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M850 195 C840 195 838 183 846 179 C848 168 862 166 868 175 C879 170 889 179 886 188 C894 195 887 202 879 202 H852"/>
+                <path d="M853 207 H883 M858 212 H878"/>
+              </g>
+              <text class="node-label" x="868" y="249" text-anchor="middle">CLOUD / SERVER</text>
+            </g>
+
+            <!-- Mobile endpoint. -->
+            <g class="network-node mobile-node" tabindex="0" role="group" aria-label="Mobile device">
+              <circle class="node-halo" cx="690" cy="323" r="46"/>
+              <circle class="node-disc" cx="690" cy="323" r="34"/>
+              <g class="node-icon" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="679" y="300" width="22" height="43" rx="4"/>
+                <path d="M686 306 H694 M687 337 H693"/>
+              </g>
+              <text class="node-label" x="690" y="377" text-anchor="middle">MOBILE DEVICE</text>
+            </g>
+
+            <!-- Small moving packets visually communicate data travelling over the links. -->
+            <g class="network-packets">
+              <circle r="4.5" class="data-packet packet-blue"><animateMotion dur="3.6s" repeatCount="indefinite" path="M158 205 C207 167 256 123 294 108"/></circle>
+              <circle r="3.8" class="data-packet packet-cyan"><animateMotion dur="3.1s" begin="-.9s" repeatCount="indefinite" path="M350 108 C399 108 429 151 457 178"/></circle>
+              <circle r="4.4" class="data-packet packet-blue"><animateMotion dur="4.2s" begin="-1.7s" repeatCount="indefinite" path="M566 174 C643 130 732 137 815 180"/></circle>
+              <circle r="3.8" class="data-packet packet-cyan"><animateMotion dur="3.8s" begin="-2.1s" repeatCount="indefinite" path="M548 256 C580 298 622 321 665 322"/></circle>
+              <circle r="3.8" class="data-packet packet-blue"><animateMotion dur="4.5s" begin="-2.4s" repeatCount="indefinite" path="M548 156 C615 89 700 65 783 77"/></circle>
+              <circle r="3.2" class="data-packet packet-cyan"><animateMotion dur="2.8s" begin="-1.2s" repeatCount="indefinite" path="M845 112 C878 125 895 145 900 164"/></circle>
+            </g>
+          </svg>
+        </div>
+
+        <div class="network-footer">
+          <span><i class="legend-mark legend-optical"></i> OPTICAL / WIRED LINKS</span>
+          <span><i class="legend-mark legend-wireless"></i> WIRELESS LINKS</span>
+          <span class="network-footer-note">ILLUSTRATIVE NETWORK FLOW · NOT LIVE TRAFFIC</span>
+        </div>
       </div>
     </section>
 
     <section class="section about-section" id="about">
-      <div class="section-heading"><p class="eyebrow"> ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="section-heading"><p class="eyebrow">ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
       <div class="about-grid">
         <div><p class="lead">I am a university student building a foundation in electronics, telecommunications, and the wider world of computing.</p><p>My studies and independent learning are helping me understand how communication systems and digital technologies work. I am also exploring how technology can support organisations, solve practical problems, and create new opportunities.</p><p>This portfolio will grow as I complete coursework, practical exercises, and projects. It will showcase genuine work and document my progress over time.</p></div>
         <aside class="info-card"><p class="card-label">CURRENT EDUCATION</p><h3>BSc Electronics & Telecommunications</h3><p>Njala University</p><div class="card-divider"></div><p class="card-label">CURRENT APPROACH</p><p>Learn the fundamentals, practise consistently, document the process, and build useful projects.</p></aside>
@@ -43,21 +202,24 @@
     </section>
 
     <section class="section interests-section" id="interests">
-      <div class="section-heading"><p class="eyebrow"> AREAS OF INTEREST</p><h2>Fields I'm <span class="gradient-text">exploring.</span></h2><p class="section-intro">These are areas I am interested in learning and developing through study and practical work.</p></div>
+      <div class="section-heading"><p class="eyebrow">AREAS OF INTEREST</p><h2>Fields I'm <span class="gradient-text">exploring.</span></h2><p class="section-intro">These are areas I am interested in learning and developing through study and practical work.</p></div>
       <div class="interest-grid">
-        <article class="interest-card"><span class="card-icon">⌘</span><h3>Information Technology</h3><p>IT foundations, computer systems, troubleshooting, and how technology supports people and organisations.</p><span class="card-number">01</span></article>
-        <article class="interest-card"><span class="card-icon">⌁</span><h3>Computer Networking</h3><p>Network fundamentals, addressing, connectivity, network design, and communication between devices.</p><span class="card-number">02</span></article>
-        <article class="interest-card"><span class="card-icon">▥</span><h3>Data Analytics</h3><p>Learning how to organise, examine, interpret, and communicate information to support decisions.</p><span class="card-number">03</span></article>
-        <article class="interest-card"><span class="card-icon">✳</span><h3>AI & Machine Learning</h3><p>Exploring artificial intelligence concepts and how intelligent systems can address real-world problems.</p><span class="card-number">04</span></article>
-        <article class="interest-card"><span class="card-icon">⌬</span><h3>Electronics</h3><p>Electronic components, circuits, signal concepts, and the systems that make modern devices work.</p><span class="card-number">05</span></article>
-        <article class="interest-card"><span class="card-icon">◉</span><h3>Telecommunications</h3><p>Communication systems, signals, transmission, and the technologies that connect people and devices.</p><span class="card-number">06</span></article>
-        <article class="interest-card"><span class="card-icon">$_</span><h3>Linux & Systems</h3><p>Building familiarity with Linux, command-line tools, system administration, and computing environments.</p><span class="card-number">07</span></article>
-        <article class="interest-card"><span class="card-icon">⌘</span><h3>Technology & Business</h3><p>Understanding how digital tools, innovation, and information systems can improve business operations.</p><span class="card-number">08</span></article>
+        <article class="interest-card"><span class="card-icon">⌘</span><h3>Information Technology</h3><p>IT foundations, computer systems, troubleshooting, and how technology supports people and organisations.</p></article>
+        <article class="interest-card"><span class="card-icon">⌁</span><h3>Computer Networking</h3><p>Network fundamentals, addressing, connectivity, network design, and communication between devices.</p></article>
+        <article class="interest-card interest-card-planned"><span class="card-icon">⌁</span><span class="interest-status">PLANNED</span><h3>Optical Fiber Communications</h3><p>Exploring how information is transmitted through optical fibers, including basic fiber components, transmission principles, and fiber-optic networks.</p></article>
+        <article class="interest-card"><span class="card-icon">✳</span><h3>AI & Machine Learning</h3><p>Exploring artificial intelligence concepts and how intelligent systems can address real-world problems.</p></article>
+        <article class="interest-card"><span class="card-icon">⌬</span><h3>Electronics</h3><p>Electronic components, circuits, signal concepts, and the systems that make modern devices work.</p></article>
+        <article class="interest-card"><span class="card-icon">◉</span><h3>Telecommunications</h3><p>Communication systems, signals, transmission, and the technologies that connect people and devices.</p></article>
+        <article class="interest-card"><span class="card-icon">$_</span><h3>Linux & Systems</h3><p>Building familiarity with Linux, command-line tools, system administration, and computing environments.</p></article>
+        <article class="interest-card"><span class="card-icon">⌘</span><h3>Technology & Business</h3><p>Understanding how digital tools, innovation, and information systems can improve business operations.</p></article>
+        <article class="interest-card interest-card-planned"><span class="card-icon">◌</span><span class="interest-status">PLANNED</span><h3>Wireless & Mobile Communications</h3><p>Learning the foundations of wireless connectivity, mobile networks, radio links, and communication between portable devices.</p></article>
+        <article class="interest-card interest-card-planned"><span class="card-icon">⌁</span><span class="interest-status">PLANNED</span><h3>Digital Communication Systems</h3><p>Exploring how digital information is represented, transmitted, received, and interpreted in communication systems.</p></article>
+        <article class="interest-card interest-card-planned"><span class="card-icon">▦</span><span class="interest-status">PLANNED</span><h3>Network Infrastructure & Cabling</h3><p>Developing an understanding of network components, structured cabling, basic connectivity layouts, and physical network infrastructure.</p></article>
       </div>
     </section>
 
     <section class="section projects-section" id="projects">
-      <div class="section-heading"><p class="eyebrow"> SELECTED WORK</p><h2>Projects & <span class="gradient-text">practice.</span></h2><p class="section-intro">A growing collection of practical work. New projects will be added as I complete and document them.</p></div>
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Projects & <span class="gradient-text">practice.</span></h2><p class="section-intro">A growing collection of practical work. New projects will be added as I complete and document them.</p></div>
       <div class="project-grid">
         <article class="project-card project-featured"><div class="project-topline"><span class="project-category">WEB DEVELOPMENT</span><span class="project-status status-progress">IN PROGRESS</span></div><div class="project-icon">⌘</div><h3>Personal Portfolio Website</h3><p>A responsive personal website built to present my education, technical interests, learning journey, and future project work in one place.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><p class="project-footnote">This website · Being developed and improved</p></article>
         <article class="project-card"><div class="project-topline"><span class="project-category">LINUX & SYSTEMS</span><span class="project-status status-practice">PRACTICE</span></div><div class="project-icon">$_</div><h3>Linux Command-Line Practice</h3><p>Hands-on practice with terminal navigation, directories, files, and basic commands while building familiarity with the Linux environment.</p><div class="project-tags"><span>Linux</span><span>Terminal</span><span>File management</span></div><p class="project-footnote">Learning exercises · Ongoing practice</p></article>
@@ -68,18 +230,18 @@
     </section>
 
     <section class="section learning-section" id="learning">
-      <div class="section-heading"><p class="eyebrow"> LEARNING JOURNEY</p><h2>Progress through <span class="gradient-text">practice.</span></h2></div>
-      <div class="learning-panel"><div><span class="panel-kicker">A CONTINUOUS PROCESS</span><h3>Learn the fundamentals. Build useful things.</h3><p>I document what I study, practise concepts through small exercises, and gradually turn that learning into projects. As each project develops, I will update its description, tools, results, and supporting links.</p></div><div class="learning-badge"><span>01</span><small>LEARN<br>AND BUILD</small></div></div>
+      <div class="section-heading"><p class="eyebrow">LEARNING JOURNEY</p><h2>Progress through <span class="gradient-text">practice.</span></h2></div>
+      <div class="learning-panel"><div><span class="panel-kicker">A CONTINUOUS PROCESS</span><h3>Learn the fundamentals. Build useful things.</h3><p>I document what I study, practise concepts through small exercises, and gradually turn that learning into projects. As each project develops, I will update its description, tools, results, and supporting links.</p></div><div class="learning-badge"><span>E&amp;T</span><small>LEARN<br>AND BUILD</small></div></div>
     </section>
 
     <section class="section cert-section" id="certifications">
-      <div class="section-heading"><p class="eyebrow"> CERTIFICATIONS</p><h2>Courses & <span class="gradient-text">certificates.</span></h2><p class="section-intro">Completed introductory learning certificates.</p></div>
+      <div class="section-heading"><p class="eyebrow">CERTIFICATIONS</p><h2>Courses & <span class="gradient-text">certificates.</span></h2><p class="section-intro">Completed introductory learning certificates.</p></div>
       <div class="cert-list"><article class="cert-item"><div class="cert-symbol">✧</div><div><h3>Introduction to Generative AI</h3><p>Simplilearn SkillUp · Powered by Google Cloud</p><span>Issued December 2026</span></div></article><article class="cert-item"><div class="cert-symbol">⌘</div><div><h3>Introduction to the Computer Networking</h3><p>Simplilearn SkillUp</p><span>Issued December 2026</span></div></article></div>
       <p class="small-note">These are introductory course-completion certificates, not professional vendor certifications.</p>
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="contact-box"><p class="eyebrow"> CONTACT</p><h2>Let's connect and <span class="gradient-text">learn.</span></h2><p>I'm interested in connecting with students, technology professionals, and others who enjoy learning and sharing ideas.</p><div class="contact-links"><a href="https://www.linkedin.com/in/andrew-b-sheriff" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/andrew-b-sheriff" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+      <div class="contact-box"><p class="eyebrow">CONTACT</p><h2>Let's connect and <span class="gradient-text">learn.</span></h2><p>I'm interested in connecting with students, technology professionals, and others who enjoy learning and sharing ideas.</p><div class="contact-links"><a href="https://www.linkedin.com/in/andrew-b-sheriff" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/andrew-b-sheriff" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
     </section>
   </main>
 
