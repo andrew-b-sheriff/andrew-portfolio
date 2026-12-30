@@ -1,0 +1,217 @@
+media:
+  - name: profile_images
+    label: Profile Photos
+    input: assets/images
+    output: assets/images
+    categories: [image]
+    rename: safe
+  - name: images
+    label: Portfolio Images
+    input: assets/uploads/images
+    output: assets/uploads/images
+    categories: [image]
+    rename: safe
+  - name: documents
+    label: Portfolio Documents
+    input: assets/uploads/documents
+    output: assets/uploads/documents
+    categories: [document]
+    rename: safe
+
+content:
+  - name: profile_group
+    label: Profile & Website
+    type: group
+    items:
+      - name: profile
+        label: Profile & About
+        type: file
+        path: content/profile.json
+        format: json
+        fields:
+          - { name: heroEyebrow, label: Homepage eyebrow, type: string }
+          - { name: heroTitleLine1, label: Homepage headline (line 1), type: string, required: true }
+          - { name: heroTitleLine2, label: Homepage headline (line 2), type: string, required: true }
+          - { name: heroDescription, label: Homepage introduction, type: text }
+          - { name: aboutLead, label: About lead paragraph, type: text }
+          - name: aboutParagraphs
+            label: About paragraphs
+            type: text
+            list: true
+          - { name: programme, label: Programme, type: string }
+          - { name: institution, label: Institution, type: string }
+          - { name: currentApproach, label: Current approach, type: text }
+          - { name: learningKicker, label: Learning section label, type: string }
+          - { name: learningHeading, label: Learning section heading, type: string }
+          - { name: learningDescription, label: Learning section description, type: text }
+          - name: portraitImage
+            label: Profile photograph
+            type: image
+            options: { media: profile_images, extensions: [jpg, jpeg, png, webp] }
+      - name: site_settings
+        label: Website Settings
+        type: file
+        path: content/site.json
+        format: json
+        fields:
+          - { name: siteTitle, label: Browser title, type: string }
+          - { name: metaDescription, label: Search description, type: text }
+          - { name: footerMessage, label: Footer message, type: string }
+          - name: defaultTheme
+            label: Default colour theme
+            type: select
+            options: { values: [blue, dark, light] }
+          - { name: projectsIntro, label: Projects introduction, type: text }
+          - { name: projectsNote, label: Projects note, type: text }
+          - { name: certificationsIntro, label: Certifications introduction, type: text }
+          - { name: certificationsNote, label: Certifications note, type: text }
+      - name: contact
+        label: Contact & Social Links
+        type: file
+        path: content/contact.json
+        format: json
+        fields:
+          - { name: email, label: Public email address, type: string }
+          - { name: linkedIn, label: LinkedIn URL, type: string }
+          - { name: github, label: GitHub URL, type: string }
+          - { name: website, label: Portfolio URL, type: string }
+          - { name: contactNote, label: Contact message, type: text }
+          - { name: availabilityText, label: Availability label, type: string }
+
+  - name: portfolio_group
+    label: Portfolio Content
+    type: group
+    items:
+      - name: interests
+        label: Areas of Interest
+        type: file
+        path: content/interests.json
+        format: json
+        list: true
+        fields:
+          - { name: title, label: Interest title, type: string, required: true }
+          - { name: description, label: Description, type: text }
+          - name: status
+            label: Display status
+            type: select
+            options: { values: [Exploring, Planned] }
+          - { name: icon, label: Icon or symbol, type: string }
+          - { name: sortOrder, label: Display order, type: number }
+          - { name: visible, label: Show on website, type: boolean, default: true }
+      - name: skills
+        label: Technical Skills
+        type: file
+        path: content/skills.json
+        format: json
+        list: true
+        fields:
+          - { name: name, label: Skill, type: string, required: true }
+          - { name: category, label: Category, type: string }
+          - name: level
+            label: Current level
+            type: select
+            options: { values: [Beginner, Foundational, Developing, Intermediate] }
+          - { name: sortOrder, label: Display order, type: number }
+          - { name: visible, label: Show on website, type: boolean, default: true }
+      - name: projects
+        label: Projects
+        type: file
+        path: content/projects.json
+        format: json
+        list: true
+        fields:
+          - { name: title, label: Project title, type: string, required: true }
+          - { name: category, label: Project category, type: string }
+          - name: status
+            label: Project status
+            type: select
+            options: { values: [Planned, In Progress, Practice, Completed] }
+          - { name: description, label: Description, type: text }
+          - { name: icon, label: Card icon or symbol, type: string }
+          - { name: featured, label: Feature this project, type: boolean }
+          - name: tools
+            label: Tools and technologies
+            type: string
+            list: true
+          - { name: footnote, label: Additional note, type: text }
+          - { name: sortOrder, label: Display order, type: number }
+          - { name: visible, label: Show on website, type: boolean, default: true }
+          - name: image
+            label: Main project image
+            type: image
+            options: { media: images, extensions: [jpg, jpeg, png, webp] }
+          - name: gallery
+            label: Additional project images
+            type: image
+            options:
+              media: images
+              multiple: { max: 8 }
+              extensions: [jpg, jpeg, png, webp]
+          - { name: repositoryUrl, label: Source code URL, type: string }
+          - { name: demoUrl, label: Live demonstration URL, type: string }
+          - name: documentation
+            label: Project documentation PDF
+            type: file
+            options: { media: documents, extensions: [pdf], maxsize: 15MB }
+      - name: certifications
+        label: Certificates
+        type: file
+        path: content/certifications.json
+        format: json
+        list: true
+        fields:
+          - { name: title, label: Certificate title, type: string, required: true }
+          - { name: issuer, label: Issuing organisation, type: string }
+          - { name: issueDate, label: Issue date, type: string }
+          - { name: summary, label: Description, type: text }
+          - { name: credentialId, label: Credential ID, type: string }
+          - { name: verificationUrl, label: Verification URL, type: string }
+          - name: certificateImage
+            label: Certificate image
+            type: image
+            options: { media: images, extensions: [jpg, jpeg, png, webp] }
+          - name: certificateFile
+            label: Certificate PDF
+            type: file
+            options: { media: documents, extensions: [pdf], maxsize: 15MB }
+          - { name: sortOrder, label: Display order, type: number }
+          - { name: visible, label: Show on website, type: boolean, default: true }
+      - name: experience
+        label: Experience & Activities
+        type: file
+        path: content/experience.json
+        format: json
+        list: true
+        fields:
+          - { name: role, label: Role or activity, type: string, required: true }
+          - { name: organisation, label: Organisation, type: string }
+          - { name: location, label: Location, type: string }
+          - { name: startDate, label: Start date, type: string }
+          - { name: endDate, label: End date, type: string }
+          - { name: current, label: Current role, type: boolean }
+          - { name: description, label: Description, type: text }
+          - name: achievements
+            label: Responsibilities or achievements
+            type: string
+            list: true
+          - { name: sortOrder, label: Display order, type: number }
+          - { name: visible, label: Show on website, type: boolean, default: true }
+      - name: updates
+        label: Learning Updates & Articles
+        type: file
+        path: content/updates.json
+        format: json
+        list: true
+        fields:
+          - { name: title, label: Update title, type: string, required: true }
+          - { name: date, label: Publication date, type: string }
+          - { name: category, label: Category, type: string }
+          - { name: excerpt, label: Short summary, type: text }
+          - { name: body, label: Full update, type: text }
+          - name: cover
+            label: Cover image
+            type: image
+            options: { media: images, extensions: [jpg, jpeg, png, webp] }
+          - { name: externalUrl, label: Related link, type: string }
+          - { name: published, label: Publish on website, type: boolean, default: false }
+          - { name: sortOrder, label: Display order, type: number }

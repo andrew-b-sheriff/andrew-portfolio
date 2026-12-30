@@ -1,0 +1,35 @@
+ANDREW B. SHERIFF — PORTFOLIO CMS START HERE
+
+This version makes the portfolio content editable through Pages CMS. It keeps the current visual design, signal intro, animated starfield, portrait, network diagram and theme switcher.
+
+WHAT IS NOW EDITABLE
+- Profile & About: homepage text, about paragraphs, education labels, learning statement and profile image.
+- Website Settings: browser title, description, footer text, default theme and section descriptions.
+- Contact & Social Links: email, LinkedIn, GitHub, contact text.
+- Areas of Interest, Technical Skills, Projects, Certificates, Experience & Activities, Learning Updates & Articles.
+- Project images, project galleries, certificate images, PDFs and documents.
+
+HOW TO INSTALL THIS UPDATE
+1. Keep this ZIP as a backup.
+2. Extract it. Open the inner andrew-portfolio folder.
+3. Copy everything inside that folder into your existing Documents/andrew-portfolio folder.
+4. Choose Replace files when Windows asks. Do NOT delete or recreate the outer folder.
+5. Open the existing folder in VS Code and run index.html with Live Server.
+6. Test the homepage, theme buttons, network animation and each content section.
+7. Open GitHub Desktop, review the changes, commit them, then Push origin.
+
+CONNECT PAGES CMS
+After the updated commit is pushed to the main branch, return to app.pagescms.org and refresh Configuration. The repository-root .pages.yml file should load automatically and the dashboard should show the managed sections. Do not save the old sample configuration from the editor before the new .pages.yml reaches GitHub.
+
+PUBLISHING
+When you save an item in Pages CMS, it writes the change to the matching JSON file and creates a GitHub commit. GitHub Pages then deploys the updated website. This may take a short time.
+
+MEDIA
+Images are uploaded to assets/uploads/images and documents to assets/uploads/documents. Use reasonably sized images and PDFs. Host large video demonstrations on a video platform and add the link to the project rather than uploading large video files to GitHub.
+
+NOTES
+- Experience and Updates sections stay hidden until you add visible entries.
+- The profile image field points to the existing assets/images folder.
+- Public contact email is optional; leave it blank until you are comfortable displaying it publicly.
+- A visitor feedback form is not yet connected; it requires a separate form service and should be configured in a later step.
+- The CMS manages content and media. Design changes, new animations and new site features still require code updates.

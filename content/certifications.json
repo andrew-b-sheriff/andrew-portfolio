@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Introduction to Generative AI",
+    "issuer": "Simplilearn SkillUp · Powered by Google Cloud",
+    "issueDate": "December 2026",
+    "summary": "Introductory course-completion certificate.",
+    "credentialId": "11184880",
+    "verificationUrl": "",
+    "certificateImage": "",
+    "certificateFile": "",
+    "visible": true,
+    "sortOrder": 1
+  },
+  {
+    "title": "Introduction to the Computer Networking",
+    "issuer": "Simplilearn SkillUp",
+    "issueDate": "December 2026",
+    "summary": "Introductory course-completion certificate.",
+    "credentialId": "11188826",
+    "verificationUrl": "",
+    "certificateImage": "",
+    "certificateFile": "",
+    "visible": true,
+    "sortOrder": 2
+  }
+]

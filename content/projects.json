@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Personal Portfolio Website",
+    "category": "WEB DEVELOPMENT",
+    "status": "In Progress",
+    "description": "A responsive personal website built to present my education, technical interests, learning journey, and future project work in one place.",
+    "icon": "⌘",
+    "featured": true,
+    "tools": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "footnote": "This website · Being developed and improved",
+    "sortOrder": 1,
+    "visible": true,
+    "image": "",
+    "gallery": [],
+    "repositoryUrl": "",
+    "demoUrl": "",
+    "documentation": ""
+  },
+  {
+    "title": "Linux Command-Line Practice",
+    "category": "LINUX & SYSTEMS",
+    "status": "Practice",
+    "description": "Hands-on practice with terminal navigation, directories, files, and basic commands while building familiarity with the Linux environment.",
+    "icon": "$_",
+    "featured": false,
+    "tools": [
+      "Linux",
+      "Terminal",
+      "File management"
+    ],
+    "footnote": "Learning exercises · Ongoing practice",
+    "sortOrder": 2,
+    "visible": true,
+    "image": "",
+    "gallery": [],
+    "repositoryUrl": "",
+    "demoUrl": "",
+    "documentation": ""
+  },
+  {
+    "title": "Cisco Packet Tracer Network Lab",
+    "category": "NETWORK SIMULATION",
+    "status": "Planned",
+    "description": "A planned practical lab to design small network topologies, configure basic addressing and device connections, then test and document end-to-end connectivity.",
+    "icon": "⌁",
+    "featured": false,
+    "tools": [
+      "Cisco Packet Tracer",
+      "LAN",
+      "IP addressing"
+    ],
+    "footnote": "To be started · Topology, configuration and test results will be documented",
+    "sortOrder": 3,
+    "visible": true,
+    "image": "",
+    "gallery": [],
+    "repositoryUrl": "",
+    "demoUrl": "",
+    "documentation": ""
+  },
+  {
+    "title": "Network Fundamentals Lab",
+    "category": "COMPUTER NETWORKING",
+    "status": "Planned",
+    "description": "A planned practical exercise covering basic network layouts, IP addressing, connectivity concepts, and clear network documentation.",
+    "icon": "⌁",
+    "featured": false,
+    "tools": [
+      "Networking",
+      "IP addressing",
+      "Network diagrams"
+    ],
+    "footnote": "To be started · Lab notes and diagrams will be added later",
+    "sortOrder": 4,
+    "visible": true,
+    "image": "",
+    "gallery": [],
+    "repositoryUrl": "",
+    "demoUrl": "",
+    "documentation": ""
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Network Fundamentals",
+    "category": "Computer Networking",
+    "level": "Foundational",
+    "sortOrder": 1
+  },
+  {
+    "name": "Basic Electronic Circuits",
+    "category": "Electronics",
+    "level": "Foundational",
+    "sortOrder": 2
+  },
+  {
+    "name": "Analog and Digital Signals",
+    "category": "Telecommunications",
+    "level": "Foundational",
+    "sortOrder": 3
+  },
+  {
+    "name": "Linux Command Line",
+    "category": "IT & Systems",
+    "level": "Beginner",
+    "sortOrder": 4
+  },
+  {
+    "name": "Microsoft Office",
+    "category": "Productivity",
+    "level": "Foundational",
+    "sortOrder": 5
+  }
+]

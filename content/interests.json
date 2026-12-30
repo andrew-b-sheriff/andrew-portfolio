@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Information Technology",
+    "description": "IT foundations, computer systems, troubleshooting, and how technology supports people and organisations.",
+    "status": "Exploring",
+    "icon": "⌘",
+    "sortOrder": 1
+  },
+  {
+    "title": "Computer Networking",
+    "description": "Network fundamentals, addressing, connectivity, network design, and communication between devices.",
+    "status": "Exploring",
+    "icon": "⌁",
+    "sortOrder": 2
+  },
+  {
+    "title": "Optical Fiber Communications",
+    "description": "Exploring how information is transmitted through optical fibers, including basic fiber components, transmission principles, and fiber-optic networks.",
+    "status": "Planned",
+    "icon": "⌁",
+    "sortOrder": 3
+  },
+  {
+    "title": "AI & Machine Learning",
+    "description": "Exploring artificial intelligence concepts and how intelligent systems can address real-world problems.",
+    "status": "Exploring",
+    "icon": "✳",
+    "sortOrder": 4
+  },
+  {
+    "title": "Electronics",
+    "description": "Electronic components, circuits, signal concepts, and the systems that make modern devices work.",
+    "status": "Exploring",
+    "icon": "⌬",
+    "sortOrder": 5
+  },
+  {
+    "title": "Telecommunications",
+    "description": "Communication systems, signals, transmission, and the technologies that connect people and devices.",
+    "status": "Exploring",
+    "icon": "◉",
+    "sortOrder": 6
+  },
+  {
+    "title": "Linux & Systems",
+    "description": "Building familiarity with Linux, command-line tools, system administration, and computing environments.",
+    "status": "Exploring",
+    "icon": "$_",
+    "sortOrder": 7
+  },
+  {
+    "title": "Technology & Business",
+    "description": "Understanding how digital tools, innovation, and information systems can improve business operations.",
+    "status": "Exploring",
+    "icon": "⌘",
+    "sortOrder": 8
+  },
+  {
+    "title": "Wireless & Mobile Communications",
+    "description": "Learning the foundations of wireless connectivity, mobile networks, radio links, and communication between portable devices.",
+    "status": "Planned",
+    "icon": "◌",
+    "sortOrder": 9
+  },
+  {
+    "title": "Digital Communication Systems",
+    "description": "Exploring how digital information is represented, transmitted, received, and interpreted in communication systems.",
+    "status": "Planned",
+    "icon": "⌁",
+    "sortOrder": 10
+  },
+  {
+    "title": "Network Infrastructure & Cabling",
+    "description": "Developing an understanding of network components, structured cabling, basic connectivity layouts, and physical network infrastructure.",
+    "status": "Planned",
+    "icon": "▦",
+    "sortOrder": 11
+  }
+]
